@@ -1,12 +1,10 @@
 <h1 align="center">🚀 API 1º Semestre - Banco de Dados</h1>
 
-<table width="100%">
-  <tr>
-    <td width="32%" align="left"><a href="../README.md">← Voltar ao portfólio</a></td>
-    <td width="32%" align="center"><a href="../README.md">Todos os projetos</a></td>
-    <td width="36%" align="right"><a href="2-Semestre.md">Próximo projeto: 2º Semestre →</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="../README.md">← Voltar ao portfólio</a>
+  &nbsp;|&nbsp;
+  <a href="API-2-semestre.md">Próximo projeto: 2º Semestre →</a>
+</p>
 
 <p align="center">
   🎓 <strong>Parceiro Acadêmico:</strong><br>
@@ -214,6 +212,6 @@ Durante o desenvolvimento da Calculadora Científica, atuei como **Desenvolvedor
   <tr>
     <td width="33%" align="left"><a href="../README.md">← Voltar ao portfólio</a></td>
     <td width="34%" align="center"><a href="../README.md">Todos os projetos</a></td>
-    <td width="33%" align="right"><a href="API-2-Semestre.md">Próximo projeto: 2º Semestre →</a></td>
+    <td width="33%" align="right"><a href="API-2-semestre.md">Próximo projeto: 2º Semestre →</a></td>
   </tr>
 </table>
