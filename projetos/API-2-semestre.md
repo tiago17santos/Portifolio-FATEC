@@ -14,8 +14,10 @@
 </p>
 
 <p align="center">
-  🔗 <strong>Repositório:</strong><br>
-  [CyberNexus/API-2sem](https://github.com/CyberNexus/API-2sem)
+  🔗 <strong>Repositório:</strong><br> 
+  <a href="https://github.com/API-2-Semestre/API-FATEC-2-SEM.-2024">CyberNexus/API 2° semestre</a>
+
+  [CyberNexus/API 2° semestre]()
 </p>
 
 ---

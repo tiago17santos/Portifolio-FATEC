@@ -13,7 +13,8 @@
 
 <p align="center">
   🔗 <strong>Repositório:</strong><br>
-  [CyberNexus/API-1sem](https://github.com/CyberNexus/API-1sem)
+  <a href="https://github.com/CyberNexus/API-1sem">CyberNexus/API 1° semestre</a>
+
 </p>
 
 ---
