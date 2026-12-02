@@ -16,11 +16,13 @@
   <a href="https://github.com/DenariusData/API-6SEM">DenariusData/API 6° semestre</a>
 </p>
 
+<p align="center"><img src="../imagens/api6.png" alt="Capa" style="width:700px;height:400px;"></p>
+
 ---
 
 ## 📌 Resumo do Projeto
 
-> **AkaVision** — plataforma para classificação, organização e recuperação de documentos técnicos, executada em infraestrutura local. A solução busca reduzir o trabalho manual de análise documental por meio de extração de texto, OCR, indexação semântica e consultas com inteligência artificial.
+> **AkaVision - Classificador de Documentos Técnicos** — Plataforma inteligente para classificação e recuperação de documentos técnicos, utilizando OCR, busca semântica e arquitetura RAG (Retrieval-Augmented Generation) com modelos de Inteligência Artificial executados localmente. A solução permite consultar documentos importados e obter respostas contextualizadas com referências às fontes, considerando também os níveis de acesso e a confidencialidade das informações.
 
 
 ---
@@ -34,7 +36,7 @@
 
 ## 💡 Solução
 
-> Desenvolvimento de uma plataforma para envio, classificação e recuperação de documentos técnicos, com recursos de extração de texto, OCR, busca semântica e consultas em linguagem natural. A solução também contempla controle de acesso por usuários, grupos, áreas e níveis de classificação, além de mecanismos de auditoria e proteção de dados.
+> Desenvolvimento de uma plataforma para envio, classificação e recuperação de documentos técnicos, com recursos de extração de texto, OCR, RAG e busca semântica e consultas em linguagem natural. A solução também contempla controle de acesso por usuários, grupos, áreas e níveis de classificação, além de mecanismos de auditoria e proteção de dados.
 
 **Funcionalidades previstas:**
 - Envio e gerenciamento de documentos técnicos.
@@ -54,6 +56,7 @@
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge">
+  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge&logo=rag&logoColor=white">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
@@ -64,6 +67,7 @@
 - **PostgreSQL:** utilizado para persistência dos dados e organização das informações de documentos e usuários.
 - **Modelos locais de Machine Learning:** utilizados na proposta de processamento documental, geração de respostas e criação de embeddings para recuperação semântica.
 - **Ollama:** utilizado na integração com modelos de linguagem locais para consultas sobre documentos técnicos.
+- **RAG:**  utilizado na arquitetura responsável por conectar a recuperação de informações dos documentos à geração de respostas pela IA.
 - **Docker:** utilizado para padronização e configuração do ambiente de desenvolvimento.
 - **Figma:** utilizado na prototipação das interfaces.
 - **Swagger:** utilizado para documentação e consulta dos endpoints da API.
@@ -120,7 +124,7 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
 <details>
   <summary>🤖 Integração com Inteligência Artificial utilizando Ollama</summary>
   <blockquote>
-    Participei do desenvolvimento de um chat integrado ao Ollama, permitindo realizar consultas e esclarecer dúvidas sobre documentos técnicos importados para a plataforma. A funcionalidade utiliza o conteúdo dos documentos como contexto para gerar respostas relacionadas às perguntas dos usuários.
+    Participei do desenvolvimento de um chat integrado ao Ollama e arquitetura RAG, permitindo realizar consultas e esclarecer dúvidas sobre documentos técnicos importados para a plataforma. A funcionalidade utiliza o conteúdo dos documentos como contexto para gerar respostas relacionadas às perguntas dos usuários.
   </blockquote>
 </details>
 
@@ -140,6 +144,13 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
   <summary>🔗 Desenvolvimento de APIs e Regras de Negócio</summary>
   <blockquote>
     Desenvolvi experiência na criação de endpoints para diferentes etapas de um processo, compreendendo a importância de organizar as operações e garantir que respeitem as regras definidas para cada perfil e situação.
+  </blockquote>
+</details>
+
+<details>
+  <summary>📥 Arquitetura RAG</summary>
+  <blockquote>
+    Compreensão prática da arquitetura RAG (Retrieval-Augmented Generation) e sua aplicação em sistemas que utilizam documentos como fonte de conhecimento.
   </blockquote>
 </details>
 
@@ -225,7 +236,7 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
     <td>Integração de modelos locais ao chat de consultas documentais.</td>
   </tr>
   <tr>
-    <td>Consulta a Documentos com IA / RAG</td>
+    <td>Aplicação de arquitetura RAG</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
     <td>Utilização do conteúdo dos documentos como contexto para respostas.</td>

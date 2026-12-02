@@ -16,10 +16,9 @@
 <p align="center">
   🔗 <strong>Repositório:</strong><br> 
   <a href="https://github.com/API-2-Semestre/API-FATEC-2-SEM.-2024">CyberNexus/API 2° semestre</a>
-
-  [CyberNexus/API 2° semestre]()
 </p>
 
+<p align="center"><img src="../imagens/api2.png" alt="Capa" style="width:700px;height:400px;"></p>
 ---
 
 ## 📌 Resumo do Projeto

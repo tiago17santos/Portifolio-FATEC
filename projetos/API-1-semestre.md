@@ -14,8 +14,9 @@
 <p align="center">
   🔗 <strong>Repositório:</strong><br>
   <a href="https://github.com/CyberNexus/API-1sem">CyberNexus/API 1° semestre</a>
-
 </p>
+
+<p align="center"><img src="../imagens/api1.png" alt="Capa" style="width:700px;height:400px;"></p>
 
 ---
 
@@ -45,6 +46,7 @@
 ## 🛠 Tecnologias Adotadas
 
 <p>
+  <img src="https://img.shields.io/badge/VisualG-007ACC?style=for-the-badge&logo=visualg&logoColor=white">
   <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">

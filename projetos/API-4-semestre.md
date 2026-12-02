@@ -18,11 +18,13 @@
   <a href="https://github.com/Vortek-API/Cimob-parent">VORTEK/API 4° semestre</a>
 </p>
 
+<p align="center"><img src="../imagens/api4.png" alt="Capa" style="width:700px;height:400px;"></p>
+
 ---
 
 ## 📌 Resumo do Projeto
 
-> **Sistema de Monitoramento de Tráfego** — plataforma web voltada ao monitoramento e à análise de dados de trânsito de São José dos Campos. O sistema utiliza informações coletadas por radares para disponibilizar indicadores, dashboards, mapas e alertas que auxiliam no acompanhamento do fluxo viário.
+> **Cimob - Sistema de Monitoramento de Tráfego** — plataforma web voltada ao monitoramento e à análise de dados de trânsito de São José dos Campos. O sistema utiliza informações coletadas por radares para disponibilizar indicadores, dashboards, mapas e alertas que auxiliam no acompanhamento do fluxo viário.
 
 
 

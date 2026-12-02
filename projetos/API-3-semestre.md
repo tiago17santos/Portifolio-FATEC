@@ -18,11 +18,13 @@
   <a href="https://github.com/Vortek-API/API3Sem">VORTEK/API 3° semestre</a>
 </p>
 
+<p align="center"><img src="../imagens/api3.png" alt="Capa" style="width:700px;height:400px;"></p>
+
 ---
 
 ## 📌 Resumo do Projeto
 
-> **Sistema de Ponto** — aplicação web para controle de jornada de trabalho de colaboradores de empresas terceirizadas. A plataforma permite gerenciar empresas e profissionais, registrar pontos, consultar históricos, gerar relatórios e acompanhar indicadores por meio de dashboards.
+> **TimeSync - Sistema de Ponto** — aplicação web para controle de jornada de trabalho de colaboradores de empresas terceirizadas. A plataforma permite gerenciar empresas e profissionais, registrar pontos, consultar históricos, gerar relatórios e acompanhar indicadores por meio de dashboards.
 
 
 ---

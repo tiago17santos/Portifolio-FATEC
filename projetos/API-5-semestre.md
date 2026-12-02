@@ -18,6 +18,8 @@
   <a href="https://github.com/23deFevereiro/FATEC-API-5-Semestre">23deFevereiro/API 5° semestre</a>
 </p>
 
+<p align="center"><img src="../imagens/api5.png" alt="Capa" style="width:700px;height:400px;"></p>
+
 ---
 
 ## 📌 Resumo do Projeto
