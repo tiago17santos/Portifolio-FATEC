@@ -15,7 +15,7 @@
 
 <p align="center">
   🔗 <strong>Repositório:</strong><br>
-  <a href="https://github.com/Vortek-API/Cimob-parent">VORTEK/API 3° semestre</a>
+  <a href="https://github.com/Vortek-API/API3Sem">VORTEK/API 3° semestre</a>
 </p>
 
 ---
@@ -53,80 +53,74 @@
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white">
   <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
-- **Java:** utilizada no desenvolvimento do backend e implementação das regras de negócio.
-- **Spring:** framework utilizado na estruturação e desenvolvimento dos serviços backend.
-- **Vue.js:** utilizado na construção das interfaces e componentes do frontend.
-- **Nuxt.js:** framework utilizado no desenvolvimento e organização da aplicação frontend.
-- **Oracle Database:** utilizado para armazenamento e gerenciamento dos dados da aplicação.
-- **Redis:** utilizado como mecanismo de cache integrado ao Spring, armazenando temporariamente os resultados de consultas pesadas realizadas no Oracle.
-- **Docker:** utilizado para configuração e execução dos serviços em containers.
-- **Git/GitHub:** utilizados para versionamento e colaboração no desenvolvimento.
-- **Figma:** utilizado na prototipação e planejamento das interfaces.
-
+- **Java:** linguagem utilizada no desenvolvimento do backend, implementação das regras de negócio e operações relacionadas ao controle de ponto.
+- **Spring:** utilizado na estruturação do backend e desenvolvimento dos serviços e endpoints da API REST.
+- **Angular:** utilizado na construção das interfaces frontend, componentes de cadastro, filtros e dashboards interativos.
+- **MySQL:** banco de dados relacional utilizado para armazenar informações de usuários, empresas, profissionais e registros de ponto.
+- **Figma:** utilizado na prototipação e planejamento visual das interfaces da aplicação.
+- **Git/GitHub:** utilizados para versionamento do código, organização dos repositórios e colaboração entre os integrantes da equipe.
 
 
 ---
 
 ## 👨‍💻 Contribuições Individuais
 
-Durante o desenvolvimento do projeto, atuei tanto no backend quanto no frontend, contribuindo para o processamento dos dados dos radares e para a apresentação das informações por meio dos dashboards.
+Durante o desenvolvimento do Sistema de Ponto, atuei como **Desenvolvedor Fullstack**, contribuindo para a construção das funcionalidades do backend e frontend, modelagem do banco de dados e integração entre as diferentes partes da aplicação.
 
 <details>
-  <summary>⚙️ Desenvolvimento de Endpoints REST</summary>
+  <summary>⚙️ Desenvolvimento dos Endpoints Backend</summary>
   <blockquote>
-    Desenvolvi endpoints no backend em Java para consulta e filtragem dos dados coletados pelos radares, permitindo que o frontend consumisse as informações de forma estruturada.
+    Implementei endpoints da API utilizando Java e Spring, incluindo operações relacionadas ao cadastro e consulta de profissionais e empresas, autenticação de usuários e geração de relatórios históricos de horas trabalhadas.
   </blockquote>
 </details>
 
 <details>
-  <summary>🔄 Tratamento e Processamento dos Dados</summary>
+  <summary>🗄️ Modelagem do Banco de Dados</summary>
   <blockquote>
-    Implementei lógicas de negócio relacionadas ao tratamento e à normalização dos dados brutos dos radares, considerando filtros por período, localização e indicadores de tráfego.
+    Participei da modelagem do banco de dados MySQL, criando tabelas para profissionais, empresas e registros de ponto, além de definir os relacionamentos necessários para manter a integridade das informações.
   </blockquote>
 </details>
 
 <details>
-  <summary>📥 Integração e Preparação dos Dados</summary>
+  <summary>🖥️ Desenvolvimento do Frontend com Angular</summary>
   <blockquote>
-    Participei da construção dos mecanismos de ingestão e processamento das informações coletadas pelos radares de trânsito, contribuindo para disponibilizar os dados à aplicação.
+    Desenvolvi componentes da interface utilizando Angular, incluindo funcionalidades de cadastro e visualização de empresas e profissionais, filtros por data, empresa e profissional, além de recursos para exportação de relatórios.
   </blockquote>
 </details>
 
 <details>
-  <summary>🗄️ Scripts de Banco de Dados</summary>
+  <summary>📊 Construção dos Dashboards</summary>
   <blockquote>
-    Criei scripts para popular o banco de dados, garantindo volume e variedade de informações para testar as funcionalidades e realizar as demonstrações do sistema durante as sprints.
+    Contribuí para o desenvolvimento dos dashboards interativos, implementando gráficos dinâmicos e filtros que permitem visualizar informações de acordo com os critérios selecionados, facilitando o acompanhamento das jornadas de trabalho.
   </blockquote>
 </details>
 
 <details>
-  <summary>⚡ Implementação de Cache com Redis</summary>
+  <summary>📄 Geração e Exportação de Relatórios</summary>
   <blockquote>
-    Implementei uma estratégia de cache utilizando Redis integrado ao Spring, por meio da anotação `@Cacheable`. Configurei o armazenamento temporário dos resultados de três consultas pesadas ao Oracle, com tempo de expiração de 10 minutos. Dessa forma, quando uma nova solicitação utiliza o mesmo identificador, o sistema recupera o resultado diretamente do cache, evitando executar novamente a consulta no banco de dados e reduzindo a sobrecarga da aplicação.
+    Trabalhei nas funcionalidades de geração e exportação de relatórios em PDF e Excel, permitindo consultar informações históricas e organizar os dados de acordo com os filtros selecionados.
   </blockquote>
 </details>
 
 <details>
-  <summary>🔐 Desenvolvimento da Tela de Login</summary>
+  <summary>🧪 Testes e Validação das Funcionalidades</summary>
   <blockquote>
-    Desenvolvi a tela de login no frontend em Vue.js, contribuindo para o fluxo de autenticação e redirecionamento conforme o perfil de acesso do usuário.
+    Realizei testes dos fluxos da aplicação e das interfaces, verificando o funcionamento dos endpoints, os retornos das operações e a integração entre frontend e backend.
   </blockquote>
 </details>
 
 <details>
-  <summary>📊 Desenvolvimento dos Dashboards</summary>
+  <summary>📚 Documentação Técnica</summary>
   <blockquote>
-    Desenvolvi componentes de visualização de dados no frontend, utilizando gráficos e indicadores dinâmicos integrados à API para facilitar o acompanhamento das informações de tráfego.
+    Contribuí para a documentação técnica do projeto, registrando informações sobre endpoints, modelos de dados e instruções necessárias para instalação e utilização do sistema.
   </blockquote>
 </details>
 
@@ -136,44 +130,58 @@ Durante o desenvolvimento do projeto, atuei tanto no backend quanto no frontend,
 ## 📚 Aprendizados Efetivos
 
 <details>
-  <summary>🔄 Processamento e Integração de Dados</summary>
+  <summary>☕ Desenvolvimento Backend com Java e Spring</summary>
   <blockquote>
-    Aprimorei minha compreensão sobre o fluxo de dados em uma aplicação, desde a coleta das informações dos radares até seu tratamento, armazenamento e disponibilização para consulta.
+    Aprofundei meus conhecimentos no desenvolvimento backend com Java e Spring, implementando endpoints REST, regras de negócio e operações relacionadas ao gerenciamento de usuários, empresas, profissionais e registros de ponto.
   </blockquote>
 </details>
 
 <details>
-  <summary>⚙️ Desenvolvimento Backend com Java</summary>
+  <summary>🖥️ Desenvolvimento Frontend com Angular</summary>
   <blockquote>
-    Desenvolvi experiência na implementação de endpoints REST e regras de negócio para consulta, filtragem e processamento de informações provenientes de fontes externas.
+    Aprimorei minha experiência na construção de interfaces web utilizando Angular, trabalhando com componentes, formulários, filtros e integração com os serviços disponibilizados pelo backend.
   </blockquote>
 </details>
 
 <details>
-  <summary>⚡ Cache e Otimização de Consultas</summary>
+  <summary>🔗 Integração entre Frontend e Backend</summary>
   <blockquote>
-    Aprendi a implementar estratégias de cache utilizando Redis integrado ao Spring. Compreendi como armazenar temporariamente resultados de consultas pesadas, configurar tempo de expiração e evitar acessos repetitivos ao banco de dados. Essa implementação demonstrou na prática como o cache pode reduzir a carga sobre o Oracle e melhorar o desempenho da aplicação.
+    Compreendi melhor como as diferentes camadas de uma aplicação se comunicam, desde a implementação dos endpoints até o consumo das informações pelo frontend, considerando os formatos de requisição e resposta.
   </blockquote>
 </details>
 
 <details>
-  <summary>📊 Visualização e Análise de Dados</summary>
+  <summary>🗄️ Modelagem e Persistência de Dados</summary>
   <blockquote>
-    Aprendi a organizar informações de tráfego em indicadores e gráficos, facilitando a interpretação dos dados e a identificação de situações relevantes.
+    Desenvolvi experiência prática com modelagem relacional utilizando MySQL, criando tabelas, relacionamentos e estruturas para armazenar informações de empresas, profissionais e jornadas de trabalho.
   </blockquote>
 </details>
 
 <details>
-  <summary>🗄️ Preparação de Dados para Testes</summary>
+  <summary>📊 Dashboards e Visualização de Informações</summary>
   <blockquote>
-    Compreendi a importância de preparar e popular o banco de dados com informações variadas para validar funcionalidades e simular cenários de utilização do sistema.
+    Aprendi a organizar informações operacionais em gráficos e indicadores interativos, utilizando filtros para facilitar a análise das jornadas de trabalho e a consulta dos dados.
   </blockquote>
 </details>
 
 <details>
-  <summary>🔗 Integração entre Camadas</summary>
+  <summary>📄 Geração de Relatórios</summary>
   <blockquote>
-    Aprimorei minha capacidade de trabalhar com backend e frontend, considerando contratos de API, estrutura das respostas e necessidades de apresentação das informações.
+    Desenvolvi conhecimentos sobre a geração e exportação de relatórios em diferentes formatos, considerando filtros e informações históricas para facilitar o acesso aos dados.
+  </blockquote>
+</details>
+
+<details>
+  <summary>🧪 Testes e Validação de Sistemas</summary>
+  <blockquote>
+    Aprendi a validar os fluxos de uma aplicação integrada, verificando o comportamento dos endpoints, as respostas do backend e a comunicação com as interfaces.
+  </blockquote>
+</details>
+
+<details>
+  <summary>📚 Documentação de Software</summary>
+  <blockquote>
+    Compreendi a importância de documentar endpoints, estruturas de dados e instruções de instalação para facilitar a manutenção e a continuidade do desenvolvimento por outros integrantes.
   </blockquote>
 </details>
 
@@ -207,28 +215,34 @@ Durante o desenvolvimento do projeto, atuei tanto no backend quanto no frontend,
     <td>Construção dos serviços backend, integração com banco de dados e implementação de funcionalidades.</td>
   </tr>
   <tr>
-    <td>Vue.js / Nuxt.js</td>
+    <td>Angular</td>
     <td>★★★☆☆</td>
     <td>Sei fazer com ajuda</td>
-    <td>Desenvolvimento das interfaces e componentes do frontend.</td>
+    <td>Desenvolvimento de componentes, formulários, filtros e dashboards interativos.</td>
   </tr>
   <tr>
-    <td>Oracle Database / SQL</td>
-    <td>★★★★☆</td>
+    <td>MySQL / SQL</td>
+    <td>★★★★★</td>
     <td>Sei fazer com autonomia</td>
-    <td>Consultas e recuperação de dados utilizados pelas funcionalidades da aplicação.</td>
+    <td>Modelagem relacional, criação de tabelas, relacionamentos e consultas aos dados. Estruturação das entidades e relacionamentos entre empresas, profissionais e registros de ponto.</td>
   </tr>
   <tr>
-    <td>Redis / Spring Cache</td>
+    <td>Dashboards e Gráficos</td>
     <td>★★★☆☆</td>
-    <td>Sei fazer com autonomia</td>
-    <td>Implementação de cache com @Cacheable, armazenando resultados de três consultas pesadas ao Oracle por 10 minutos e evitando consultas repetidas para o mesmo identificador.</td>
+    <td>Sei fazer com ajuda</td>
+    <td>Construção de visualizações dinâmicas e filtros para acompanhamento das jornadas de trabalho.</td>
   </tr>
   <tr>
-    <td>Docker</td>
-    <td>★★★★☆</td>
+    <td>Exportação de Relatórios</td>
+    <td>★★★☆☆</td>
     <td>Sei fazer com ajuda</td>
-    <td>Utilização de containers para configuração e execução dos serviços da aplicação.</td>
+    <td>Implementação de funcionalidades para exportação de relatórios em PDF e Excel.</td>
+  </tr>
+  <tr>
+    <td>Documentação Técnica</td>
+    <td>★★★☆☆</td>
+    <td>Sei fazer com ajuda</td>
+    <td>Documentação de endpoints, modelos de dados e instruções de instalação.</td>
   </tr>
   <tr>
     <td>Git / GitHub</td>
@@ -267,27 +281,31 @@ Durante o desenvolvimento do projeto, atuei tanto no backend quanto no frontend,
   </tr>
   <tr>
     <td>Resolução de Problemas</td>
-    <td>Trabalhei na otimização do acesso aos dados, utilizando Redis para evitar consultas repetitivas e reduzir a sobrecarga do banco Oracle.</td>
+    <td>Trabalhei na identificação e correção de problemas durante o desenvolvimento e integração das funcionalidades, incluindo inconsistências nos dados e dificuldades nos fluxos da aplicação.</td>
   </tr>
   <tr>
     <td>Pensamento Analítico</td>
-    <td>Analisei o comportamento das consultas ao banco de dados e identifiquei oportunidades de melhoria no desempenho da aplicação.</td>
-  </tr>
-  <tr>
-    <td>Visão Sistêmica</td>
-    <td>Compreendi a integração entre frontend, backend, banco de dados e cache, considerando os impactos de cada camada no funcionamento da aplicação.</td>
+    <td>Analisei as necessidades do sistema e a estrutura dos dados para implementar funcionalidades de consulta, filtros e relatórios de forma coerente.</td>
   </tr>
   <tr>
     <td>Trabalho em Equipe</td>
-    <td>Colaborei com os integrantes no desenvolvimento e na integração das funcionalidades, respeitando as responsabilidades de cada parte do sistema.</td>
+    <td>Colaborei com os integrantes responsáveis pelas diferentes partes da aplicação, alinhando os contratos da API e os fluxos de comunicação entre frontend e backend.</td>
   </tr>
   <tr>
-    <td>Organização</td>
-    <td>Organizei minhas atividades de desenvolvimento e acompanhei as entregas conforme o planejamento das sprints.</td>
+    <td>Comunicação</td>
+    <td>Participei dos alinhamentos técnicos com a equipe para esclarecer dúvidas sobre funcionalidades, integrações e estrutura dos dados.</td>
+  </tr>
+  <tr>
+    <td>Gestão do Tempo</td>
+    <td>Organizei minhas entregas dentro das sprints planejadas, priorizando funcionalidades importantes para a evolução do sistema.</td>
   </tr>
   <tr>
     <td>Adaptabilidade</td>
-    <td>Atuei em diferentes partes do projeto, envolvendo desenvolvimento backend, frontend, banco de dados e otimização de desempenho.</td>
+    <td>Atuei em diferentes camadas da aplicação, contribuindo tanto no backend quanto no frontend e banco de dados.</td>
+  </tr>
+  <tr>
+    <td>Atenção aos Detalhes</td>
+    <td>Verifiquei os dados apresentados nos relatórios e dashboards, buscando garantir consistência nas informações e nos resultados das consultas.</td>
   </tr>
 </table>
 
