@@ -1,7 +1,7 @@
-<h1 align="center">🚀 API 3º Semestre - Banco de Dados</h1>
+<h1 align="center">🚀 API 6º Semestre - Banco de Dados</h1>
 
 <p align="center">
-  <a href="API-3-semestre.md">← Projeto anterior: 5º Semestre</a>
+  <a href="API-5-semestre.md">← Projeto anterior: 5º Semestre</a>
   &nbsp;|&nbsp;
   <a href="../README.md">📂 Todos os projetos</a>
 </p>
@@ -15,6 +15,15 @@
   🔗 <strong>Repositório:</strong><br>
   <a href="https://github.com/DenariusData/API-6SEM">DenariusData/API 6° semestre</a>
 </p>
+
+<table align="center">
+  <tr><td><strong>Papel</strong></td><td>Desenvolvedor Fullstack</td></tr>
+  <tr><td><strong>Equipe</strong></td><td>7 integrantes</td></tr>
+  <tr><td><strong>Sprints</strong></td><td>3 sprints (07/09 a 22/11/2026)</td></tr>
+  <tr><td><strong>Repositório</strong></td><td><a href="https://github.com/DenariusData/API-6SEM">DenariusData/API 6º semestre</a></td></tr>
+  <tr><td><strong>Escopo entregue por mim</strong></td><td>13 tarefas: benchmark dos modelos locais, banco separado de dados pessoais, back-end de login, fluxo de validação de documentos, edição de dados pessoais com confirmação por e-mail, filtro de permissão antes da IA, existência mínima e teste com dois usuários.</td></tr>
+  <tr><td><strong>Fora do meu escopo</strong></td><td>Pipeline do RAG, OCR, telas do chat e da tela Meus Dados e infraestrutura, feitos por outros integrantes. A meta de 10 s por resposta não foi atingida: as respostas levaram de 29 a 45 s no hardware disponível.</td></tr>
+</table>
 
 <p align="center"><img src="../imagens/api6.png" alt="Capa" style="width:700px;height:400px;"></p>
 
@@ -38,7 +47,7 @@
 
 > Desenvolvimento de uma plataforma para envio, classificação e recuperação de documentos técnicos, com recursos de extração de texto, OCR, RAG e busca semântica e consultas em linguagem natural. A solução também contempla controle de acesso por usuários, grupos, áreas e níveis de classificação, além de mecanismos de auditoria e proteção de dados.
 
-**Funcionalidades previstas:**
+**Funcionalidades entregues:**
 - Envio e gerenciamento de documentos técnicos.
 - Extração de texto e OCR.
 - Classificação e organização dos documentos.
@@ -65,9 +74,9 @@
 - **Vue.js:** utilizado no desenvolvimento do frontend e na construção das interfaces de interação com os usuários.
 - **Django / Django REST Framework:** utilizados no backend para implementação da API REST, regras de negócio e funcionalidades relacionadas ao processamento dos documentos e ao chat com IA.
 - **PostgreSQL:** utilizado para persistência dos dados e organização das informações de documentos e usuários.
-- **Modelos locais de Machine Learning:** utilizados na proposta de processamento documental, geração de respostas e criação de embeddings para recuperação semântica.
+- **Modelos locais de Machine Learning:** utilizados no processamento de documentos, geração de respostas e criação de embeddings para recuperação semântica.
 - **Ollama:** utilizado na integração com modelos de linguagem locais para consultas sobre documentos técnicos.
-- **RAG:**  utilizado na arquitetura responsável por conectar a recuperação de informações dos documentos à geração de respostas pela IA.
+- **RAG:** utilizado na arquitetura responsável por conectar a recuperação de informações dos documentos à geração de respostas pela IA.
 - **Docker:** utilizado para padronização e configuração do ambiente de desenvolvimento.
 - **Figma:** utilizado na prototipação das interfaces.
 - **Swagger:** utilizado para documentação e consulta dos endpoints da API.
@@ -80,37 +89,44 @@
 Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, contribuindo para a implementação de funcionalidades no backend e frontend, modelagem do banco de dados e integração de serviços.
 
 <details>
-  <summary>🗄️ Modelagem do Banco de Dados</summary>
+  <summary>📏 Benchmark de Modelos Locais (AKA-10)</summary>
   <blockquote>
-    Participei da modelagem do banco de dados, contribuindo para a estruturação das informações necessárias ao gerenciamento dos documentos, usuários e funcionalidades da plataforma.
+    Comparei dois modelos de linguagem locais de 3 bilhões de parâmetros, registrando tempo de resposta, consumo de memória e fidelidade às fontes, para apoiar a escolha do modelo usado pela plataforma.
   </blockquote>
 </details>
 
 <details>
-  <summary>🔐 Autenticação e Gerenciamento de Usuários</summary>
+  <summary>🗄️ Banco Separado de Dados Pessoais</summary>
   <blockquote>
-    Desenvolvi funcionalidades relacionadas ao login e gerenciamento de usuários, além de participar da implementação de assinaturas e envio de e-mails pela plataforma.
+    Criei um banco separado só para os dados pessoais, deixando no banco dos documentos apenas o identificador do usuário, e atualizei a modelagem de dados com os estados e o histórico dos documentos.
+  </blockquote>
+</details>
+
+<details>
+  <summary>🔐 Back-end de Login</summary>
+  <blockquote>
+    Desenvolvi o back-end de login, validando as credenciais e abrindo a sessão, e conectei a tela de login do frontend ao backend.
   </blockquote>
 </details>
 
 <details>
   <summary>📋 Fluxo de Validação de Documentos</summary>
   <blockquote>
-    Durante a segunda sprint, desenvolvi funcionalidades relacionadas ao fluxo de validação de documentos. Implementei os estados de validação e o histórico de documentos no banco de dados, além dos endpoints responsáveis pela aprovação e devolução dos documentos.
+    Durante a segunda sprint, desenvolvi o fluxo de validação de documentos: os estados de validação e o histórico no banco e os endpoints de aprovação e devolução com as regras do fluxo.
   </blockquote>
 </details>
 
 <details>
   <summary>⚙️ Endpoints de Consulta e Reenvio</summary>
   <blockquote>
-    Implementei endpoints para consulta da fila de validação, dos documentos do usuário e dos detalhes de cada documento. Também desenvolvi a funcionalidade que permite ao autor reenviar documentos que foram devolvidos durante o processo de validação.
+    Implementei os endpoints da fila de validação, dos documentos do usuário e dos detalhes de cada documento (AKA-52), além do endpoint que permite ao autor reenviar um documento devolvido (AKA-47).
   </blockquote>
 </details>
 
 <details>
-  <summary>👤 Tela Meus Dados e Validação por E-mail</summary>
+  <summary>👤 Edição de Dados Pessoais com Confirmação por E-mail</summary>
   <blockquote>
-    Desenvolvi a tela “Meus Dados”, permitindo que o usuário edite suas informações pessoais. A funcionalidade foi integrada ao envio de e-mails com links de validação que possuem prazo de expiração.
+    Desenvolvi no back-end o CRUD para o usuário editar as próprias informações pessoais, com o serviço de dados pessoais e a confirmação por e-mail. A tela “Meus Dados” que consome esse serviço foi feita por outro integrante.
   </blockquote>
 </details>
 
@@ -122,9 +138,9 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
 </details>
 
 <details>
-  <summary>🤖 Integração com Inteligência Artificial utilizando Ollama</summary>
+  <summary>🛡️ Permissão Antes da IA</summary>
   <blockquote>
-    Participei do desenvolvimento de um chat integrado ao Ollama e arquitetura RAG, permitindo realizar consultas e esclarecer dúvidas sobre documentos técnicos importados para a plataforma. A funcionalidade utiliza o conteúdo dos documentos como contexto para gerar respostas relacionadas às perguntas dos usuários.
+    Implementei o filtro que remove os trechos que o usuário não pode ver antes de montar o contexto do RAG, a regra de existência mínima (documento sem permissão mostra apenas "acesso não autorizado") e o teste que faz a mesma pergunta com dois usuários de permissões diferentes e compara as respostas.
   </blockquote>
 </details>
 
@@ -150,7 +166,7 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
 <details>
   <summary>📥 Arquitetura RAG</summary>
   <blockquote>
-    Compreensão prática da arquitetura RAG (Retrieval-Augmented Generation) e sua aplicação em sistemas que utilizam documentos como fonte de conhecimento.
+    Compreendi na prática a arquitetura RAG (Retrieval-Augmented Generation) e sua aplicação em sistemas que utilizam documentos como fonte de conhecimento, especialmente o cuidado de filtrar o que entra no contexto do modelo.
   </blockquote>
 </details>
 
@@ -164,7 +180,7 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
 <details>
   <summary>🤖 Integração com Modelos de IA Locais</summary>
   <blockquote>
-    Ampliei meus conhecimentos sobre integração de modelos de linguagem locais utilizando Ollama, compreendendo como disponibilizar documentos como contexto para responder perguntas dos usuários.
+    Ampliei meus conhecimentos sobre modelos de linguagem locais executados com o Ollama ao comparar dois modelos no benchmark, considerando tempo de resposta, memória e fidelidade às fontes.
   </blockquote>
 </details>
 
@@ -189,7 +205,7 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
 
 ### 🧠 Hard Skills
 
-> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆ Ouvi falar (lembrar) → ★★☆☆ Entendi → ★★★☆ Sei fazer com ajuda (aplicar) → ★★★★ Sei fazer com autonomia (aplicar)
+> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆☆ Ouvi falar (lembrar) → ★★☆☆☆ Entendi (compreender) → ★★★☆☆ Sei fazer com ajuda (aplicar) → ★★★★☆ Sei fazer com autonomia (aplicar) → ★★★★★ Referência (defino o padrão e oriento os outros)
 
 
 <table align="center">
@@ -202,62 +218,62 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
   <tr>
     <td>Python / Django</td>
     <td>★★★★★</td>
-    <td>Sei fazer com autonomia</td>
-    <td>Desenvolvimento backend, APIs e regras de negócio.</td>
+    <td>Referência</td>
+    <td>Entreguei 13 tarefas com testes e fui o apoio técnico da equipe nas regras do fluxo de validação.</td>
   </tr>
   <tr>
     <td>Vue.js</td>
     <td>★★★★☆</td>
-    <td>Sei fazer com ajuda</td>
-    <td>Desenvolvimento das interfaces e funcionalidades do frontend.</td>
+    <td>Sei fazer com autonomia</td>
+    <td>Conectei a tela de login ao backend e configurei o pre-commit do frontend.</td>
   </tr>
   <tr>
-    <td>PostgreSQL  / SQL</td>
-    <td>★★★★★</td>
+    <td>PostgreSQL / SQL</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Modelagem e persistência dos dados de documentos e usuários.</td>
+    <td>Criei o banco separado de dados pessoais e os estados e o histórico dos documentos.</td>
   </tr>
   <tr>
     <td>APIs REST</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Implementação dos endpoints de validação, consulta e gerenciamento.</td>
+    <td>Implementei os endpoints da fila de validação, aprovação, devolução e reenvio.</td>
   </tr>
   <tr>
     <td>Integração de E-mails</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Envio de links de validação e comunicação com usuários.</td>
+    <td>Implementei a confirmação por e-mail na edição de dados pessoais.</td>
   </tr>
   <tr>
     <td>Ollama / IA Generativa</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Integração de modelos locais ao chat de consultas documentais.</td>
+    <td>Comparei dois modelos locais no benchmark e consumi o serviço de IA no filtro de permissão.</td>
   </tr>
   <tr>
     <td>Aplicação de arquitetura RAG</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Utilização do conteúdo dos documentos como contexto para respostas.</td>
+    <td>Filtrei os trechos por permissão antes de montar o contexto do RAG, sobre o pipeline feito pela equipe.</td>
   </tr>
   <tr>
     <td>Docker</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Configuração e padronização do ambiente de desenvolvimento.</td>
+    <td>Configurei e usei o ambiente em containers para desenvolver e testar.</td>
   </tr>
   <tr>
     <td>Git / GitHub</td>
     <td>★★★★★</td>
-    <td>Sei fazer com autonomia</td>
-    <td>Versionamento de código, organização de branches e colaboração no desenvolvimento.</td>
+    <td>Referência</td>
+    <td>Implementei o rastreio de requisitos nos PRs e o pre-commit do frontend usado pela equipe.</td>
   </tr>
   <tr>
     <td>Scrum / Metodologia Ágil</td>
-    <td>★★★★★</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Organização do backlog e facilitação das cerimônias da equipe - Daily, planning, review</td>
+    <td>Entreguei 13 tarefas nas três sprints, cada uma ligada ao Jira e ao seu PR.</td>
   </tr>
 </table>
 
@@ -265,30 +281,39 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
 ### 🤝 Soft Skills
 
 
+
+> **Níveis das soft skills:** Básico (pratico quando a situação pede) → Intermediário (pratico com consistência e com evidência no projeto) → Avançado (conduzo outras pessoas nessa competência)
+
 <table align="center">
   <tr>
-    <th width="200px">Habilidade</th>
+    <th width="180px">Habilidade</th>
+    <th width="120px">Nível</th>
     <th width="350px">Aplicação no Projeto</th>
   </tr>
   <tr>
     <td>Proatividade</td>
-    <td>Assumi atividades em diferentes partes da aplicação e auxiliei os demais desenvolvedores na resolução de dificuldades técnicas.</td>
+    <td>Intermediário</td>
+    <td>Assumi a separação dos dados pessoais logo na sprint 1, antes de existir qualquer tela.</td>
   </tr>
   <tr>
     <td>Comunicação</td>
-    <td>Esclareci dúvidas sobre o funcionamento do sistema, regras de negócio e implementação das funcionalidades.</td>
+    <td>Avançado</td>
+    <td>Expliquei aos colegas as regras do fluxo de validação e do filtro de permissão para que eles avançassem nas próprias tarefas.</td>
   </tr>
   <tr>
     <td>Responsabilidade</td>
-    <td>Acompanhei as atividades das sprints e contribuí com as entregas previstas para o projeto.</td>
+    <td>Intermediário</td>
+    <td>Entreguei as 13 tarefas atribuídas a mim nas três sprints, todas com PR e testes.</td>
   </tr>
   <tr>
     <td>Resolução de Problemas</td>
-    <td>Trabalhei na implementação de fluxos de validação e na análise de dúvidas e dificuldades relacionadas ao comportamento do sistema.</td>
+    <td>Intermediário</td>
+    <td>Coloquei o filtro de permissão antes do contexto da IA, para que um trecho proibido nunca chegasse ao modelo.</td>
   </tr>
   <tr>
     <td>Colaboração</td>
-    <td>Trabalhei em conjunto com os integrantes na integração entre frontend, backend e banco de dados.</td>
+    <td>Intermediário</td>
+    <td>Integrei os meus endpoints às telas feitas pelos colegas de frontend.</td>
   </tr>
 </table>
 
@@ -296,7 +321,7 @@ Durante o desenvolvimento do AkaVision, atuei como **Desenvolvedor Fullstack**, 
 
 <table width="100%">
   <tr>
-    <td width="33%" align="left"><a href="API-3-semestre.md">← Projeto anterior: 5º Semestre</a></td>
+    <td width="33%" align="left"><a href="API-5-semestre.md">← Projeto anterior: 5º Semestre</a></td>
     <td width="34%" align="center"><a href="../README.md">Todos os projetos</a></td>
   </tr>
 </table>
