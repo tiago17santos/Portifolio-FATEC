@@ -1,4 +1,4 @@
-﻿<h1 align="center">📌 Portfólio API's Banco de Dados</h1>
+﻿<h1 align="center">📌 Portfólio das APIs — Banco de Dados</h1>
 <h3 align="center">Tiago Alberto Silva dos Santos</h3>
 
 <p align="center">
@@ -8,7 +8,7 @@ Trabalho de graduação na modalidade Portfólio dos projetos realizados utiliza
 <p align="center">
   <img src="https://img.shields.io/badge/FATEC-São José dos Campos-0057B7?style=for-the-badge">
   <img src="https://img.shields.io/badge/Curso-Banco de Dados-2E8B57?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Turma-2023.2-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Turma-2024.1-orange?style=for-the-badge">
 </p>
 
 <div align="center">
@@ -30,7 +30,7 @@ Olá! Sou profissional de desenvolvimento de software e estudante do curso de **
 
 Tenho experiência no desenvolvimento de aplicações utilizando principalmente **Python, Java, SQL e tecnologias voltadas ao desenvolvimento backend**. Ao longo da minha formação acadêmica e experiência profissional, também desenvolvi conhecimentos em desenvolvimento frontend, automação de processos, integração de sistemas e análise de dados.
 
-Atualmente, atuo como **Desenvolvedor Python Júnior na Graúna Aerospace**, trabalhando no desenvolvimento de sistemas internos e na automação de processos. Minhas atividades envolvem:
+Atualmente, atuo como **Desenvolvedor de Software Júnior na Graúna Aerospace**, trabalhando no desenvolvimento de sistemas internos e na automação de processos. Minhas atividades envolvem:
 
 - Desenvolvimento de aplicações e APIs utilizando Python e Django;
 - Automação de processos com Selenium, OCR, Pandas e PyAutoGUI;
@@ -69,16 +69,28 @@ Meu interesse profissional está voltado principalmente ao desenvolvimento backe
 
 Durante os projetos acadêmicos, tive contato com a metodologia **Scrum**, participando da organização e acompanhamento das atividades de desenvolvimento.
 
-Em projetos nos quais atuei como Scrum Master, minhas atividades envolveram:
+Atuei como desenvolvedor em todos os projetos. No 2° e 5º semestre, também apoiei a organização das sprints e conduzi dailies quando o Scrum Master estava ausente. Ao longo dos projetos, minhas atividades ligadas ao processo envolveram:
 
-- Apoio na organização e acompanhamento das Sprints;
-- Participação e facilitação de reuniões de planejamento e acompanhamento;
-- Organização das tarefas e acompanhamento das entregas;
-- Comunicação entre os integrantes da equipe e alinhamento das atividades;
-- Utilização de ferramentas como Jira e GitHub para organização do desenvolvimento.
+- Planejamento das minhas tarefas a partir do backlog de cada sprint;
+- Uso do Jira e do GitHub para ligar commits e PRs às tarefas;
+- Padronização de commits e branches com hooks de pre-commit (5º e 6º semestres);
+- Rastreio de requisitos nos PRs (6º semestre).
 
 Também participei de atividades de modelagem, documentação, integração e revisão de código, trabalhando em conjunto com integrantes de diferentes áreas do desenvolvimento.
 
+
+---
+
+## 🗺️ Visão Geral
+
+| Semestre | Projeto | Parceiro | Meu papel | Equipe | Sprints | Repositório |
+|---|---|---|---|---|---|---|
+| 1º — 2024/1 | Calculadora Científica | FATEC SJC | Desenvolvedor | 8 | 4 | Não está mais público |
+| 2º — 2024/2 | PACER | FATEC SJC | Desenvolvedor | 5 | 4 | [API-FATEC-2-SEM.-2024](https://github.com/API-2-Semestre/API-FATEC-2-SEM.-2024) |
+| 3º — 2025/1 | TimeSync | ALTAVE | Desenvolvedor Fullstack | 8 | 3 | [API3Sem](https://github.com/Vortek-API/API3Sem) |
+| 4º — 2025/2 | Cimob | Prefeitura de SJC | Desenvolvedor (back-end) | 8 | 3 | [Cimob-parent](https://github.com/Vortek-API/Cimob-parent) |
+| 5º — 2026/1 | Lunae | SIATT | Desenvolvedor Fullstack | 6 | 3 | [FATEC-API-5-Semestre](https://github.com/23deFevereiro/FATEC-API-5-Semestre) |
+| 6º — 2026/2 | AkaVision | AKAER | Desenvolvedor Fullstack | 7 | 3 | [API-6SEM](https://github.com/DenariusData/API-6SEM) |
 
 ---
 
@@ -116,7 +128,7 @@ Aplicação de linha de comando desenvolvida para reunir operações matemática
 
 **PACER — CyberNexus**
 
-Sistema desktop para apoiar a avaliação de competências por pares (PACER), automatizando cálculos e organizando o processo de avaliação manual dos professores..
+Sistema desktop para apoiar a avaliação de competências por pares (PACER), automatizando cálculos e organizando o processo de avaliação manual dos professores.
 
 **Tecnologias:**
 
@@ -124,7 +136,7 @@ Sistema desktop para apoiar a avaliação de competências por pares (PACER), au
 ![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**🧩 Minha atuação:** Desenvolvimento de funcionalidades, regras de negócio, interface JavaFX e atuação como Scrum Master.
+**🧩 Minha atuação:** Regras de negócio em Java, ajustes na interface JavaFX, modelagem do banco e geração do executável.
 
 📎 [Ver projeto completo →](projetos/API-2-semestre.md)
 
@@ -146,7 +158,7 @@ Sistema web para controle de ponto e gestão de profissionais, com funcionalidad
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**🧩 Minha atuação:** Desenvolvimento backend e frontend, endpoints REST, modelagem de dados, dashboards e relatórios.
+**🧩 Minha atuação:** Endpoints REST de empresas e profissionais, edição de pontos, filtros e exportação de relatórios em PDF e CSV.
 
 📎 [Ver projeto completo →](projetos/API-3-semestre.md)
 
@@ -169,7 +181,7 @@ Sistema voltado ao monitoramento de indicadores de mobilidade urbana, utilizando
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**🧩 Minha atuação:** Desenvolvimento de indicadores de tráfego, dashboards e integração com serviços backend.
+**🧩 Minha atuação:** Quatro indicadores de tráfego, CRUD de usuário e bot de alertas no Telegram, no back-end.
 
 📎 [Ver projeto completo →](projetos/API-4-semestre.md)
 
@@ -192,7 +204,7 @@ Plataforma analítica para gestão de projetos, integrando dados de diferentes f
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**🧩 Minha atuação:** Desenvolvimento Fullstack, modelagem do banco de dados, dashboards, integrações com Jira e Requirements Track e apoio à organização do processo de desenvolvimento.
+**🧩 Minha atuação:** Modelagem de dados inicial, gráfico de horas por funcionário, pre-commit para padronizar commits e branches, integração do ReqTrack com o Jira e apoio à organização das sprints.
 
 📎 [Ver projeto completo →](projetos/API-5-semestre.md)
 
@@ -215,13 +227,30 @@ Plataforma para classificação e recuperação inteligente de documentos técni
 ![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=flat-square&logo=rag&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**🧩 Minha atuação:** Desenvolvimento Fullstack, modelagem de dados, autenticação, assinaturas, fluxo de validação de documentos e integração com chat de IA baseado em RAG.
+**🧩 Minha atuação:** Benchmark de modelos locais, banco separado de dados pessoais, login, fluxo de validação de documentos e filtro de permissão antes da IA.
 
 📎 [Ver projeto completo →](projetos/API-6-semestre.md)
 
 </td>
 </tr>
 </table>
+
+---
+
+## 🤝 Evolução das Soft Skills
+
+Níveis: **Básico** (pratico quando a situação pede) → **Intermediário** (pratico com consistência e com evidência no projeto) → **Avançado** (conduzo outras pessoas nessa competência). O traço indica que a habilidade não foi um destaque naquele semestre. A evidência de cada nível está na página do semestre.
+
+| Soft skill | 1º | 2º | 3º | 4º | 5º | 6º |
+|---|---|---|---|---|---|---|
+| Trabalho em Equipe / Colaboração | Básico | Intermediário | Intermediário | Intermediário | Intermediário | Intermediário |
+| Atenção aos Detalhes | Intermediário | Intermediário | Intermediário | Intermediário | Intermediário | Intermediário |
+| Organização | Básico | Intermediário | Intermediário | Intermediário | Avançado | Avançado |
+| Comunicação | Básico | Básico | Básico | Intermediário | Intermediário | Avançado |
+| Proatividade | Básico | Intermediário | Intermediário | Intermediário | Intermediário | Intermediário |
+| Adaptabilidade | Básico | Intermediário | Intermediário | Intermediário | Intermediário | Avançado |
+| Resolução de Problemas | Básico | Intermediário | Intermediário | Intermediário | Intermediário | Intermediário |
+| Liderança | Básico | Intermediário | Intermediário | Intermediário | Intermediário | Intermediário |
 
 ---
 
