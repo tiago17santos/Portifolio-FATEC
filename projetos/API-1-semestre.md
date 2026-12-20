@@ -1,7 +1,7 @@
 <h1 align="center">🚀 API 1º Semestre - Banco de Dados</h1>
 
 <p align="center">
-  <a href="../README.md">← Voltar ao portfólio</a>
+  <a href="../README.md">📂 Todos os projetos</a>
   &nbsp;|&nbsp;
   <a href="API-2-semestre.md">Próximo projeto: 2º Semestre →</a>
 </p>
@@ -13,8 +13,17 @@
 
 <p align="center">
   🔗 <strong>Repositório:</strong><br>
-  <a href="https://github.com/CyberNexus/API-1sem">CyberNexus/API 1° semestre</a>
+  O repositório da equipe (CyberNexus) não está mais público. As contribuições abaixo são sustentadas pela apresentação das sprints e pelos prints do código.
 </p>
+
+<table align="center">
+  <tr><td><strong>Papel</strong></td><td>Desenvolvedor</td></tr>
+  <tr><td><strong>Equipe</strong></td><td>8 integrantes</td></tr>
+  <tr><td><strong>Sprints</strong></td><td>4 sprints (1 a 4)</td></tr>
+  <tr><td><strong>Repositório</strong></td><td>Não está mais público</td></tr>
+  <tr><td><strong>Escopo entregue por mim</strong></td><td>Conversões entre as bases binária e octal, nos dois sentidos, do VisualG ao TypeScript.</td></tr>
+  <tr><td><strong>Fora do meu escopo</strong></td><td>Demais operações da calculadora (básicas, fatorial, segundo grau, juros, strings), feitas pelos outros integrantes; não houve interface gráfica.</td></tr>
+</table>
 
 <p align="center"><img src="../imagens/api1.png" alt="Capa" style="width:700px;height:400px;"></p>
 
@@ -34,7 +43,7 @@
 
 ## 💡 Solução
 
-> Desenvolvimento de uma calculadora científica em Visualg/TypeScript, dividida em módulos de operações entre os 8 integrantes do grupo, cobrindo desde operações básicas até funcionalidades mais complexas como fatorial, conversão de bases numéricas e cálculo de juros simples e compostos.
+> Desenvolvimento de uma calculadora científica em VisualG/TypeScript, dividida em módulos de operações entre os 8 integrantes do grupo, cobrindo desde operações básicas até funcionalidades mais complexas como fatorial, conversão de bases numéricas e cálculo de juros simples e compostos.
 
 **Funcionalidades:**
 - Operações básicas (soma, subtração, multiplicação, divisão)
@@ -54,7 +63,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
-- **Visulg**: utilizado na fase inicial do projeto para desenvolvimento e validação dos algoritmos em pseudocódigo, facilitando o entendimento da lógica antes da implementação em linguagem de programação real..
+- **VisualG**: utilizado na fase inicial do projeto para desenvolvimento e validação dos algoritmos em pseudocódigo, facilitando o entendimento da lógica antes da implementação em linguagem de programação real.
 - **TypeScript**: linguagem principal da implementação final, proporcionando tipagem estática e organização do código na construção dos módulos da calculadora.
 - **JavaScript**: gerado a partir da compilação do TypeScript, utilizado na execução dos módulos no ambiente Node.js.
 - **Microsoft Excel**: utilizado na fase de prototipação e validação das fórmulas de conversão numérica, permitindo testar os resultados antes da implementação no código.
@@ -88,20 +97,6 @@ Durante o desenvolvimento da Calculadora Científica, atuei como **Desenvolvedor
   </blockquote>
 </details>
 
-<details>
-  <summary>📊 Acompanhamento do Cronograma</summary>
-  <blockquote>
-  Monitorei o cumprimento das datas de início e término de cada uma das quatro sprints, ajustando o ritmo da equipe conforme a complexidade das user stories e assegurando que as entregas fossem feitas dentro do prazo estabelecido.
-  </blockquote>
-</details>
-
-<details>
-  <summary>🤝 Alinhamento entre Equipe e Product Owner</summary>
-  <blockquote>
-  Servi como ponte entre a Product Owner e os desenvolvedores, ajudando a traduzir os requisitos funcionais do projeto em tarefas executáveis e garantindo que as prioridades definidas no backlog fossem respeitadas.
-  </blockquote>
-</details>
-
 ---
 
 
@@ -124,7 +119,7 @@ Durante o desenvolvimento da Calculadora Científica, atuei como **Desenvolvedor
 
 <details>
   <summary>👥 Trabalho Colaborativo</summary>
-  <blockquote>Compreendi a importância de desenvolver funcionalidades de forma organizada com scrum e integrar os módulos individuais ao sistema principal utilizando Git e GitHub.</blockquote>
+  <blockquote>Compreendi a importância de desenvolver funcionalidades de forma organizada com Scrum e de integrar os módulos individuais ao sistema principal utilizando Git e GitHub.</blockquote>
 </details>
 
 ---
@@ -134,7 +129,7 @@ Durante o desenvolvimento da Calculadora Científica, atuei como **Desenvolvedor
 
 ### 🧠 Hard Skills
 
-> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆ Ouvi falar (lembrar) → ★★☆☆ Entendi → ★★★☆ Sei fazer com ajuda (aplicar) → ★★★★ Sei fazer com autonomia (aplicar)
+> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆☆ Ouvi falar (lembrar) → ★★☆☆☆ Entendi (compreender) → ★★★☆☆ Sei fazer com ajuda (aplicar) → ★★★★☆ Sei fazer com autonomia (aplicar) → ★★★★★ Referência (defino o padrão e oriento os outros)
 
 
 <table align="center">
@@ -148,37 +143,37 @@ Durante o desenvolvimento da Calculadora Científica, atuei como **Desenvolvedor
     <td>VisualG / Portugol</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Desenvolvimento de algoritmos em pseudocódigo, utilizando estruturas de controle, repetição e manipulação de variáveis.</td>
+    <td>Desenvolvi em pseudocódigo os algoritmos de conversão entre binário e octal, com estruturas de controle e repetição.</td>
   </tr>
   <tr>
     <td>TypeScript</td>
-    <td>★★★★☆</td>
+    <td>★★★☆☆</td>
     <td>Sei fazer com ajuda</td>
-    <td>Implementação das funcionalidades de conversão, utilizando funções e organização do código.</td>
+    <td>Reimplementei as conversões em TypeScript e as integrei ao menu da calculadora, com apoio da equipe.</td>
   </tr>
   <tr>
     <td>Lógica de Conversão de Bases</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Desenvolvimento da lógica para conversão entre os sistemas binário, octal, decimal e hexadecimal.</td>
+    <td>Construí a lógica de conversão entre binário e octal, nos dois sentidos.</td>
   </tr>
   <tr>
     <td>Microsoft Excel</td>
     <td>★★★★☆</td>
-    <td>Sei fazer com ajuda</td>
-    <td>Utilização de fórmulas para prototipação e validação dos resultados das conversões numéricas.</td>
+    <td>Sei fazer com autonomia</td>
+    <td>Prototipei as fórmulas de conversão para conferir os resultados antes de codificar.</td>
   </tr>
   <tr>
-    <td>Git/GitHub</td>
-    <td>★★★★★</td>
-    <td>Sei fazer com autonomia</td>
-    <td>Versionamento do código e colaboração no repositório compartilhado da equipe.</td>
+    <td>Git / GitHub</td>
+    <td>★★★☆☆</td>
+    <td>Sei fazer com ajuda</td>
+    <td>Primeiro contato com versionamento: commits no repositório compartilhado da equipe.</td>
   </tr>
   <tr>
     <td>Scrum / Metodologia Ágil</td>
-    <td>★★★★★</td>
-    <td>Sei fazer com autonomia</td>
-    <td>Daily, planning, review</td>
+    <td>★★☆☆☆</td>
+    <td>Entendi</td>
+    <td>Primeiro contato com Scrum: participei das quatro sprints como desenvolvedor.</td>
   </tr>
 </table>
 
@@ -186,26 +181,34 @@ Durante o desenvolvimento da Calculadora Científica, atuei como **Desenvolvedor
 ### 🤝 Soft Skills
 
 
+
+> **Níveis das soft skills:** Básico (pratico quando a situação pede) → Intermediário (pratico com consistência e com evidência no projeto) → Avançado (conduzo outras pessoas nessa competência)
+
 <table align="center">
   <tr>
-    <th width="200px">Habilidade</th>
+    <th width="180px">Habilidade</th>
+    <th width="120px">Nível</th>
     <th width="350px">Aplicação no Projeto</th>
   </tr>
   <tr>
     <td>Autodidaxia</td>
-    <td>Pesquisei e estudei por conta própria as regras de conversão entre bases numéricas para desenvolver corretamente os algoritmos.</td>
+    <td>Intermediário</td>
+    <td>Estudei por conta própria as regras de conversão entre bases para escrever os algoritmos de binário e octal.</td>
   </tr>
   <tr>
     <td>Atenção aos Detalhes</td>
-    <td>Validei os resultados das conversões em diferentes ferramentas, buscando garantir a precisão dos cálculos implementados.</td>
+    <td>Intermediário</td>
+    <td>Conferi cada conversão no Excel antes de implementá-la, para garantir a precisão dos resultados.</td>
   </tr>
   <tr>
     <td>Trabalho em Equipe</td>
-    <td>Colaborei com os demais integrantes, integrando minhas funcionalidades ao sistema principal da calculadora.</td>
+    <td>Básico</td>
+    <td>Integrei as minhas conversões ao menu da calculadora, que reunia os módulos dos outros sete integrantes.</td>
   </tr>
   <tr>
     <td>Organização</td>
-    <td>Organizei minhas atividades conforme as etapas e entregas planejadas pela equipe durante o desenvolvimento.</td>
+    <td>Básico</td>
+    <td>Dividi o meu trabalho em etapas (VisualG, Excel e TypeScript) e entreguei cada uma dentro da sprint.</td>
   </tr>
 </table>
 
@@ -213,7 +216,7 @@ Durante o desenvolvimento da Calculadora Científica, atuei como **Desenvolvedor
 
 <table width="100%">
   <tr>
-    <td width="33%" align="left"><a href="../README.md">← Voltar ao portfólio</a></td>
+    <td width="33%" align="left"></td>
     <td width="34%" align="center"><a href="../README.md">Todos os projetos</a></td>
     <td width="33%" align="right"><a href="API-2-semestre.md">Próximo projeto: 2º Semestre →</a></td>
   </tr>

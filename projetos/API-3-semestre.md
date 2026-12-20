@@ -18,6 +18,15 @@
   <a href="https://github.com/Vortek-API/API3Sem">VORTEK/API 3° semestre</a>
 </p>
 
+<table align="center">
+  <tr><td><strong>Papel</strong></td><td>Desenvolvedor Fullstack</td></tr>
+  <tr><td><strong>Equipe</strong></td><td>8 integrantes</td></tr>
+  <tr><td><strong>Sprints</strong></td><td>3 sprints (1 a 3)</td></tr>
+  <tr><td><strong>Repositório</strong></td><td><a href="https://github.com/Vortek-API/API3Sem">VORTEK/API 3º semestre</a></td></tr>
+  <tr><td><strong>Escopo entregue por mim</strong></td><td>Endpoints de empresas e profissionais (busca, cadastro, exclusão, DTOs, foto do colaborador), edição de pontos com justificativa, filtros e ordenação, exportação de relatórios em PDF e CSV e container do MySQL.</td></tr>
+  <tr><td><strong>Fora do meu escopo</strong></td><td>Tela de dashboards e autenticação, feitas por outros integrantes.</td></tr>
+</table>
+
 <p align="center"><img src="../imagens/api3.png" alt="Capa" style="width:700px;height:400px;"></p>
 
 ---
@@ -80,35 +89,35 @@ Durante o desenvolvimento do Sistema de Ponto, atuei como **Desenvolvedor Fullst
 <details>
   <summary>⚙️ Desenvolvimento dos Endpoints Backend</summary>
   <blockquote>
-    Implementei endpoints da API utilizando Java e Spring, incluindo operações relacionadas ao cadastro e consulta de profissionais e empresas, autenticação de usuários e geração de relatórios históricos de horas trabalhadas.
+    Implementei endpoints da API com Java e Spring para busca, cadastro e exclusão de profissionais e empresas, com DTOs, validação de CPF e CNPJ como componentes e envio da foto do colaborador (aceitando também cadastros sem foto). Também criei o endpoint de edição dos pontos.
   </blockquote>
 </details>
 
 <details>
   <summary>🗄️ Modelagem do Banco de Dados</summary>
   <blockquote>
-    Participei da modelagem do banco de dados MySQL, criando tabelas para profissionais, empresas e registros de ponto, além de definir os relacionamentos necessários para manter a integridade das informações.
+    Participei da modelagem do banco de dados MySQL, corrigindo o mapeamento dos atributos das entidades de profissionais, empresas e registros de ponto, e criei o container com a imagem do MySQL usado pela equipe.
   </blockquote>
 </details>
 
 <details>
   <summary>🖥️ Desenvolvimento do Frontend com Angular</summary>
   <blockquote>
-    Desenvolvi componentes da interface utilizando Angular, incluindo funcionalidades de cadastro e visualização de empresas e profissionais, filtros por data, empresa e profissional, além de recursos para exportação de relatórios.
+    Desenvolvi componentes da interface em Angular: ordenação alfabética, filtro por data de cadastro, filtro de profissionais pelo status e avisos quando não há empresas ou colaboradores cadastrados.
   </blockquote>
 </details>
 
 <details>
-  <summary>📊 Construção dos Dashboards</summary>
+  <summary>✏️ Edição de Pontos com Justificativa</summary>
   <blockquote>
-    Contribuí para o desenvolvimento dos dashboards interativos, implementando gráficos dinâmicos e filtros que permitem visualizar informações de acordo com os critérios selecionados, facilitando o acompanhamento das jornadas de trabalho.
+    Criei o modal de edição de pontos, que carrega os dados do colaborador, exige uma justificativa para a alteração, destaca os campos incorretos antes de salvar e mostra mensagens de erro claras.
   </blockquote>
 </details>
 
 <details>
   <summary>📄 Geração e Exportação de Relatórios</summary>
   <blockquote>
-    Trabalhei nas funcionalidades de geração e exportação de relatórios em PDF e Excel, permitindo consultar informações históricas e organizar os dados de acordo com os filtros selecionados.
+    Implementei a exportação de relatórios com escolha entre PDF e CSV, incluindo o layout e a estilização do relatório em PDF com os dados filtrados.
   </blockquote>
 </details>
 
@@ -160,9 +169,9 @@ Durante o desenvolvimento do Sistema de Ponto, atuei como **Desenvolvedor Fullst
 </details>
 
 <details>
-  <summary>📊 Dashboards e Visualização de Informações</summary>
+  <summary>✏️ Formulários e Validação no Frontend</summary>
   <blockquote>
-    Aprendi a organizar informações operacionais em gráficos e indicadores interativos, utilizando filtros para facilitar a análise das jornadas de trabalho e a consulta dos dados.
+    Aprendi a validar dados no frontend antes de enviá-los ao backend, destacando campos incorretos e exibindo mensagens de erro que orientam o usuário na correção.
   </blockquote>
 </details>
 
@@ -194,7 +203,7 @@ Durante o desenvolvimento do Sistema de Ponto, atuei como **Desenvolvedor Fullst
 
 ### 🧠 Hard Skills
 
-> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆ Ouvi falar (lembrar) → ★★☆☆ Entendi → ★★★☆ Sei fazer com ajuda (aplicar) → ★★★★ Sei fazer com autonomia (aplicar)
+> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆☆ Ouvi falar (lembrar) → ★★☆☆☆ Entendi (compreender) → ★★★☆☆ Sei fazer com ajuda (aplicar) → ★★★★☆ Sei fazer com autonomia (aplicar) → ★★★★★ Referência (defino o padrão e oriento os outros)
 
 
 <table align="center">
@@ -208,67 +217,61 @@ Durante o desenvolvimento do Sistema de Ponto, atuei como **Desenvolvedor Fullst
     <td>Java</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Desenvolvimento do backend e implementação das regras de negócio da aplicação.</td>
+    <td>Implementei os endpoints de empresas e profissionais e a edição de pontos.</td>
   </tr>
   <tr>
     <td>Spring Framework</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Construção dos serviços backend, integração com banco de dados e implementação de funcionalidades.</td>
+    <td>Estruturei controllers, DTOs e validações de CPF e CNPJ como componentes.</td>
   </tr>
   <tr>
     <td>Angular</td>
     <td>★★★☆☆</td>
     <td>Sei fazer com ajuda</td>
-    <td>Desenvolvimento de componentes, formulários, filtros e dashboards interativos.</td>
+    <td>Desenvolvi filtros, ordenação, o modal de edição de pontos e a exportação de relatórios.</td>
   </tr>
   <tr>
     <td>MySQL / SQL</td>
-    <td>★★★★★</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Modelagem relacional, criação de tabelas, relacionamentos e consultas aos dados. Estruturação das entidades e relacionamentos entre empresas, profissionais e registros de ponto.</td>
-  </tr>
-  <tr>
-    <td>Dashboards e Gráficos</td>
-    <td>★★★☆☆</td>
-    <td>Sei fazer com ajuda</td>
-    <td>Construção de visualizações dinâmicas e filtros para acompanhamento das jornadas de trabalho.</td>
+    <td>Mapeei as entidades no banco e subi o MySQL em container para o time.</td>
   </tr>
   <tr>
     <td>Exportação de Relatórios</td>
-    <td>★★★☆☆</td>
-    <td>Sei fazer com ajuda</td>
-    <td>Implementação de funcionalidades para exportação de relatórios em PDF e Excel.</td>
+    <td>★★★★☆</td>
+    <td>Sei fazer com autonomia</td>
+    <td>Implementei a escolha entre PDF e CSV e o layout do relatório em PDF.</td>
   </tr>
   <tr>
     <td>Documentação Técnica</td>
     <td>★★★☆☆</td>
     <td>Sei fazer com ajuda</td>
-    <td>Documentação de endpoints, modelos de dados e instruções de instalação.</td>
+    <td>Registrei endpoints e instruções de uso no repositório.</td>
   </tr>
   <tr>
     <td>Git / GitHub</td>
-    <td>★★★★★</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Versionamento de código, organização de branches e colaboração no desenvolvimento.</td>
+    <td>Commits ligados às tarefas do Jira e organização dos pacotes do backend.</td>
   </tr>
   <tr>
     <td>Figma</td>
     <td>★★★☆☆</td>
     <td>Sei fazer com ajuda</td>
-    <td>Consulta e utilização de protótipos para orientar a implementação das interfaces.</td>
+    <td>Consultei os protótipos para implementar o modal e os filtros.</td>
   </tr>
   <tr>
     <td>APIs REST</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Implementação de endpoints e integração entre frontend e backend.</td>
+    <td>Implementei endpoints e os integrei ao frontend em Angular.</td>
   </tr>
   <tr>
     <td>Scrum / Metodologia Ágil</td>
-    <td>★★★★★</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Organização do backlog e facilitação das cerimônias da equipe - Daily, planning, review</td>
+    <td>Trabalhei com as tarefas no Jira nas três sprints, mantendo os cards atualizados.</td>
   </tr>
 </table>
 
@@ -276,38 +279,49 @@ Durante o desenvolvimento do Sistema de Ponto, atuei como **Desenvolvedor Fullst
 ### 🤝 Soft Skills
 
 
+
+> **Níveis das soft skills:** Básico (pratico quando a situação pede) → Intermediário (pratico com consistência e com evidência no projeto) → Avançado (conduzo outras pessoas nessa competência)
+
 <table align="center">
   <tr>
-    <th width="200px">Habilidade</th>
+    <th width="180px">Habilidade</th>
+    <th width="120px">Nível</th>
     <th width="350px">Aplicação no Projeto</th>
   </tr>
   <tr>
     <td>Resolução de Problemas</td>
-    <td>Trabalhei na identificação e correção de problemas durante o desenvolvimento e integração das funcionalidades, incluindo inconsistências nos dados e dificuldades nos fluxos da aplicação.</td>
+    <td>Intermediário</td>
+    <td>Ajustei o cadastro para aceitar profissionais sem foto (VTK-125).</td>
   </tr>
   <tr>
     <td>Pensamento Analítico</td>
-    <td>Analisei as necessidades do sistema e a estrutura dos dados para implementar funcionalidades de consulta, filtros e relatórios de forma coerente.</td>
+    <td>Intermediário</td>
+    <td>Implementei os filtros por data de cadastro e por status e a ordenação alfabética para facilitar a consulta dos registros.</td>
   </tr>
   <tr>
     <td>Trabalho em Equipe</td>
-    <td>Colaborei com os integrantes responsáveis pelas diferentes partes da aplicação, alinhando os contratos da API e os fluxos de comunicação entre frontend e backend.</td>
+    <td>Intermediário</td>
+    <td>Integrei os meus endpoints de empresas, profissionais e pontos às telas feitas pelos colegas.</td>
   </tr>
   <tr>
     <td>Comunicação</td>
-    <td>Participei dos alinhamentos técnicos com a equipe para esclarecer dúvidas sobre funcionalidades, integrações e estrutura dos dados.</td>
+    <td>Básico</td>
+    <td>Tirei dúvidas de integração entre front e back nos alinhamentos técnicos da equipe.</td>
   </tr>
   <tr>
     <td>Gestão do Tempo</td>
-    <td>Organizei minhas entregas dentro das sprints planejadas, priorizando funcionalidades importantes para a evolução do sistema.</td>
+    <td>Básico</td>
+    <td>Entreguei as tarefas VTK de cada sprint dentro do prazo planejado.</td>
   </tr>
   <tr>
     <td>Adaptabilidade</td>
-    <td>Atuei em diferentes camadas da aplicação, contribuindo tanto no backend quanto no frontend e banco de dados.</td>
+    <td>Intermediário</td>
+    <td>Atuei no backend em Spring e no frontend em Angular conforme a necessidade da sprint.</td>
   </tr>
   <tr>
     <td>Atenção aos Detalhes</td>
-    <td>Verifiquei os dados apresentados nos relatórios e dashboards, buscando garantir consistência nas informações e nos resultados das consultas.</td>
+    <td>Intermediário</td>
+    <td>Destaquei os campos incorretos antes de salvar e escrevi mensagens de erro claras na edição de pontos.</td>
   </tr>
 </table>
 
@@ -317,6 +331,6 @@ Durante o desenvolvimento do Sistema de Ponto, atuei como **Desenvolvedor Fullst
   <tr>
     <td width="33%" align="left"><a href="API-2-semestre.md">← Projeto anterior: 2º Semestre</a></td>
     <td width="34%" align="center"><a href="../README.md">Todos os projetos</a></td>
-    <td width="33%" align="right"><a href="API-4-Semestre.md">Próximo projeto: 4º Semestre →</a></td>
+    <td width="33%" align="right"><a href="API-4-semestre.md">Próximo projeto: 4º Semestre →</a></td>
   </tr>
 </table>

@@ -1,11 +1,11 @@
-<h1 align="center">🚀 API 3º Semestre - Banco de Dados</h1>
+<h1 align="center">🚀 API 5º Semestre - Banco de Dados</h1>
 
 <p align="center">
-  <a href="API-3-semestre.md">← Projeto anterior: 4º Semestre</a>
+  <a href="API-4-semestre.md">← Projeto anterior: 4º Semestre</a>
   &nbsp;|&nbsp;
   <a href="../README.md">📂 Todos os projetos</a>
   &nbsp;|&nbsp;
-  <a href="API-5-semestre.md">Próximo projeto: 6º Semestre →</a>
+  <a href="API-6-semestre.md">Próximo projeto: 6º Semestre →</a>
 </p>
 
 <p align="center">
@@ -17,6 +17,15 @@
   🔗 <strong>Repositório:</strong><br>
   <a href="https://github.com/23deFevereiro/FATEC-API-5-Semestre">23deFevereiro/API 5° semestre</a>
 </p>
+
+<table align="center">
+  <tr><td><strong>Papel</strong></td><td>Desenvolvedor Fullstack</td></tr>
+  <tr><td><strong>Equipe</strong></td><td>6 integrantes</td></tr>
+  <tr><td><strong>Sprints</strong></td><td>3 sprints (16/03 a 31/05/2026)</td></tr>
+  <tr><td><strong>Repositório</strong></td><td><a href="https://github.com/23deFevereiro/FATEC-API-5-Semestre">23deFevereiro/API 5º semestre</a></td></tr>
+  <tr><td><strong>Escopo entregue por mim</strong></td><td>Modelagem de dados inicial, gráfico de horas por funcionário no projeto (endpoint, testes e componente), hooks de pre-commit que validam commits e branches, e integração do ReqTrack com o Jira.</td></tr>
+  <tr><td><strong>Fora do meu escopo</strong></td><td>Condução do Scrum (Scrum Master: Davi Soares), ETL dos CSVs e os demais dashboards.</td></tr>
+</table>
 
 <p align="center"><img src="../imagens/api5.png" alt="Capa" style="width:700px;height:400px;"></p>
 
@@ -79,16 +88,16 @@
 Durante o desenvolvimento do Lunae, atuei como **Desenvolvedor Fullstack**, realizando atividades de ponta a ponta, desde a implementação das funcionalidades no backend até sua integração e apresentação no frontend.
 
 <details>
-  <summary>📊 Desenvolvimento dos Dashboards</summary>
+  <summary>📊 Gráfico de Horas por Funcionário</summary>
   <blockquote>
-    Desenvolvi gráficos e componentes para os dashboards analíticos utilizando Vue.js, integrando as interfaces aos dados processados e disponibilizados pelo backend em Django.
+    Desenvolvi o gráfico de horas por funcionário na página do projeto: o service e as views no backend em Django, com testes, e o componente do gráfico no frontend em Vue.js.
   </blockquote>
 </details>
 
 <details>
   <summary>🗄️ Modelagem do Banco de Dados</summary>
   <blockquote>
-    Participei da modelagem lógica do banco de dados PostgreSQL, contribuindo para a organização das estruturas utilizadas pela plataforma e para a disponibilização das informações analíticas.
+    Fiz a modelagem de dados inicial da plataforma no PostgreSQL, base para as estruturas usadas pelos dashboards.
   </blockquote>
 </details>
 
@@ -102,14 +111,14 @@ Durante o desenvolvimento do Lunae, atuei como **Desenvolvedor Fullstack**, real
 <details>
   <summary>⚙️ Padronização com Pre-commit</summary>
   <blockquote>
-    Implementei o uso de pre-commit no ambiente de desenvolvimento do Visual Studio Code, contribuindo para estabelecer mecanismos de padronização dos commits e da criação de branches pela equipe.
+    Criei os hooks de pre-commit, no backend e no frontend, que validam o padrão das mensagens de commit e dos nomes de branch de toda a equipe, e ajustei os scripts de validação quando necessário.
   </blockquote>
 </details>
 
 <details>
-  <summary>🤝 Atuação como Scrum Master</summary>
+  <summary>🤝 Apoio à Organização das Sprints</summary>
   <blockquote>
-    Em determinado período do projeto, desempenhei o papel de Scrum Master, conduzindo reuniões de Daily e Sprint Planning em conjunto com o Product Owner. Essa atuação envolveu a organização e o alinhamento das atividades previstas para as sprints.
+    Apoiei a organização das sprints e conduzi dailies quando o Scrum Master estava ausente, mantendo o acompanhamento das atividades previstas.
   </blockquote>
 </details>
 
@@ -156,7 +165,7 @@ Durante o desenvolvimento do Lunae, atuei como **Desenvolvedor Fullstack**, real
 <details>
   <summary>🔄 Gestão Ágil de Projetos</summary>
   <blockquote>
-    Aprimorei minha experiência com Scrum ao conduzir reuniões de planejamento e acompanhamento, alinhando as atividades da equipe com as prioridades definidas junto ao Product Owner.
+    Aprimorei minha experiência com Scrum ao apoiar a organização das sprints e conduzir dailies na ausência do Scrum Master.
   </blockquote>
 </details>
 
@@ -167,7 +176,7 @@ Durante o desenvolvimento do Lunae, atuei como **Desenvolvedor Fullstack**, real
 
 ### 🧠 Hard Skills
 
-> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆ Ouvi falar (lembrar) → ★★☆☆ Entendi → ★★★☆ Sei fazer com ajuda (aplicar) → ★★★★ Sei fazer com autonomia (aplicar)
+> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆☆ Ouvi falar (lembrar) → ★★☆☆☆ Entendi (compreender) → ★★★☆☆ Sei fazer com ajuda (aplicar) → ★★★★☆ Sei fazer com autonomia (aplicar) → ★★★★★ Referência (defino o padrão e oriento os outros)
 
 
 <table align="center">
@@ -179,57 +188,57 @@ Durante o desenvolvimento do Lunae, atuei como **Desenvolvedor Fullstack**, real
   </tr>
   <tr>
     <td>Python / Django</td>
-    <td>★★★★★</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Desenvolvimento backend, APIs, regras de negócio e processamento de dados.</td>
+    <td>Implementei o service e as views de horas por funcionário, com testes.</td>
   </tr>
   <tr>
     <td>Vue.js</td>
-    <td>★★★★☆</td>
-    <td>Sei fazer com ajuda</td>
-    <td>Construção de interfaces e gráficos para os dashboards.</td>
-  </tr>
-  <tr>
-    <td>Pandas / ETL </td>
     <td>★★★☆☆</td>
     <td>Sei fazer com ajuda</td>
-    <td>Tratamento e transformação dos arquivos CSV.</td>
+    <td>Criei o gráfico de horas por funcionário na página do projeto.</td>
   </tr>
   <tr>
-    <td>PostgreSQL  / SQL</td>
+    <td>Pandas / ETL</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Modelagem lógica e organização dos dados analíticos.</td>
+    <td>Acompanhei o tratamento dos CSVs feito pela equipe, sem implementar o ETL.</td>
+  </tr>
+  <tr>
+    <td>PostgreSQL / SQL</td>
+    <td>★★★★☆</td>
+    <td>Sei fazer com autonomia</td>
+    <td>Fiz a modelagem de dados inicial da plataforma.</td>
   </tr>
   <tr>
     <td>Modelagem Dimensional</td>
     <td>★★★☆☆</td>
-    <td>Sei fazer com autonomia</td>
-    <td>Organização dos dados em modelo estrela.</td>
+    <td>Sei fazer com ajuda</td>
+    <td>Participei da organização dos dados em modelo estrela, com apoio da equipe.</td>
   </tr>
   <tr>
     <td>Docker</td>
     <td>★★★★☆</td>
-    <td>Sei fazer com ajuda</td>
-    <td>Configuração e padronização do ambiente de desenvolvimento.</td>
+    <td>Sei fazer com autonomia</td>
+    <td>Usei o ambiente em containers para desenvolver e testar.</td>
   </tr>
   <tr>
     <td>Git / GitHub</td>
     <td>★★★★★</td>
-    <td>Sei fazer com autonomia</td>
-    <td>Versionamento de código, organização de branches e colaboração no desenvolvimento.</td>
+    <td>Referência</td>
+    <td>Criei os hooks de pre-commit que validam o padrão de commits e de branches de toda a equipe.</td>
   </tr>
   <tr>
-    <td>Requirements Track / Jira</td>
+    <td>ReqTrack / Jira</td>
     <td>★★★★☆</td>
-    <td>Sei fazer com ajuda</td>
-    <td>Integração e rastreabilidade de requisitos e commits. Padronização do fluxo de commits e branches.</td>
+    <td>Sei fazer com autonomia</td>
+    <td>Integrei o ReqTrack ao Jira para ligar os commits aos requisitos atendidos.</td>
   </tr>
   <tr>
     <td>Scrum / Metodologia Ágil</td>
-    <td>★★★★★</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Organização do backlog e facilitação das cerimônias da equipe - Daily, planning, review</td>
+    <td>Apoiei a organização das sprints e conduzi dailies quando o Scrum Master estava ausente.</td>
   </tr>
 </table>
 
@@ -237,30 +246,39 @@ Durante o desenvolvimento do Lunae, atuei como **Desenvolvedor Fullstack**, real
 ### 🤝 Soft Skills
 
 
+
+> **Níveis das soft skills:** Básico (pratico quando a situação pede) → Intermediário (pratico com consistência e com evidência no projeto) → Avançado (conduzo outras pessoas nessa competência)
+
 <table align="center">
   <tr>
-    <th width="200px">Habilidade</th>
+    <th width="180px">Habilidade</th>
+    <th width="120px">Nível</th>
     <th width="350px">Aplicação no Projeto</th>
   </tr>
   <tr>
-    <td>Liderança </td>
-    <td>Desenvolvida durante a atuação como Scrum Master, conduzindo reuniões e auxiliando no alinhamento das atividades.</td>
+    <td>Liderança</td>
+    <td>Intermediário</td>
+    <td>Conduzi dailies quando o Scrum Master estava ausente, mantendo o acompanhamento das tarefas da sprint.</td>
   </tr>
   <tr>
-    <td>Comunicação </td>
-    <td>Fundamental para facilitar o diálogo entre a equipe e o Product Owner durante o planejamento das sprints.</td>
+    <td>Comunicação</td>
+    <td>Intermediário</td>
+    <td>Usei a comunicação para apresentar à equipe o padrão de commits e de branches validado pelo pre-commit.</td>
   </tr>
   <tr>
-    <td>Organização </td>
-    <td>Exercitada na condução das reuniões, estruturação das atividades e padronização do fluxo de desenvolvimento.</td>
+    <td>Organização</td>
+    <td>Avançado</td>
+    <td>Defini o padrão de commits e branches que toda a equipe passou a seguir, com validação automática no pre-commit.</td>
   </tr>
   <tr>
-    <td>Adaptabilidade </td>
-    <td>Necessária para atuar em diferentes frentes, incluindo desenvolvimento Fullstack, banco de dados, integrações e Scrum.</td>
+    <td>Adaptabilidade</td>
+    <td>Intermediário</td>
+    <td>Alternei entre backend, frontend, modelagem e ferramentas de rastreio conforme a sprint pedia.</td>
   </tr>
   <tr>
-    <td>Colaboração  </td>
-    <td>Importante para alinhar as implementações individuais às necessidades da equipe e às entregas do projeto.</td>
+    <td>Colaboração</td>
+    <td>Intermediário</td>
+    <td>Corrigi os scripts de validação de commits e de branches (#38, #41) para que funcionassem para toda a equipe.</td>
   </tr>
 </table>
 
@@ -268,8 +286,8 @@ Durante o desenvolvimento do Lunae, atuei como **Desenvolvedor Fullstack**, real
 
 <table width="100%">
   <tr>
-    <td width="33%" align="left"><a href="API-3-semestre.md">← Projeto anterior: 3º Semestre</a></td>
+    <td width="33%" align="left"><a href="API-4-semestre.md">← Projeto anterior: 4º Semestre</a></td>
     <td width="34%" align="center"><a href="../README.md">Todos os projetos</a></td>
-    <td width="33%" align="right"><a href="API-5-Semestre.md">Próximo projeto: 5º Semestre →</a></td>
+    <td width="33%" align="right"><a href="API-6-semestre.md">Próximo projeto: 6º Semestre →</a></td>
   </tr>
 </table>

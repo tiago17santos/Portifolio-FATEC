@@ -18,7 +18,17 @@
   <a href="https://github.com/API-2-Semestre/API-FATEC-2-SEM.-2024">CyberNexus/API 2° semestre</a>
 </p>
 
+<table align="center">
+  <tr><td><strong>Papel</strong></td><td>Desenvolvedor</td></tr>
+  <tr><td><strong>Equipe</strong></td><td>5 integrantes</td></tr>
+  <tr><td><strong>Sprints</strong></td><td>4 sprints (1 a 4)</td></tr>
+  <tr><td><strong>Repositório</strong></td><td><a href="https://github.com/API-2-Semestre/API-FATEC-2-SEM.-2024">CyberNexus/API 2º semestre</a></td></tr>
+  <tr><td><strong>Escopo entregue por mim</strong></td><td>Regras de negócio em Java (datas das sprints, bloqueio de critérios, pontuações negativas, botões de sprint), ajustes de telas JavaFX, participação na modelagem e geração do executável .jar.</td></tr>
+  <tr><td><strong>Fora do meu escopo</strong></td><td>Condução do Scrum (Scrum Master: Victor Souza) e a maior parte das telas, feitas por outros integrantes.</td></tr>
+</table>
+
 <p align="center"><img src="../imagens/api2.png" alt="Capa" style="width:700px;height:400px;"></p>
+
 ---
 
 ## 📌 Resumo do Projeto
@@ -69,7 +79,7 @@
 
 ## 👨‍💻 Contribuições Individuais
 
-Durante o desenvolvimento do PACER, atuei como **Desenvolvedor e Scrum Master**, contribuindo tanto na implementação técnica da aplicação quanto na organização das atividades da equipe.
+Durante o desenvolvimento do PACER, atuei como **Desenvolvedor**, contribuindo com regras de negócio em Java, ajustes nas telas JavaFX, modelagem do banco de dados e empacotamento da aplicação.
 
 
 <details>
@@ -101,9 +111,9 @@ Durante o desenvolvimento do PACER, atuei como **Desenvolvedor e Scrum Master**,
 </details>
 
 <details>
-  <summary>🤝 Atuação como Scrum Master</summary>
+  <summary>🤝 Integração com as Telas da Equipe</summary>
   <blockquote>
-    Atuei na organização das atividades da equipe, acompanhando o backlog das sprints e facilitando as cerimônias ágeis, como planning, review e retrospectiva. Também contribuí para o alinhamento das prioridades junto ao Product Owner e para o acompanhamento das entregas.
+    Integrei as minhas regras de negócio às telas desenvolvidas por outros dois integrantes e ajustei as classes de modelo quando a estrutura do banco mudou, sem gerar retrabalho nas telas.
   </blockquote>
 </details>
 
@@ -143,7 +153,7 @@ Durante o desenvolvimento do PACER, atuei como **Desenvolvedor e Scrum Master**,
 <details>
   <summary>🔄 Metodologia Ágil e Scrum</summary>
   <blockquote>
-    Aprimorei minha experiência com Scrum ao atuar como Scrum Master, acompanhando o backlog, facilitando reuniões e contribuindo para a organização e evolução das entregas durante as sprints.
+    Aprimorei minha experiência com Scrum ao participar das quatro sprints como desenvolvedor, planejando as minhas tarefas pelo backlog de cada sprint e entregando as regras de negócio dentro do prazo.
   </blockquote>
 </details>
 
@@ -154,7 +164,7 @@ Durante o desenvolvimento do PACER, atuei como **Desenvolvedor e Scrum Master**,
 
 ### 🧠 Hard Skills
 
-> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆ Ouvi falar (lembrar) → ★★☆☆ Entendi → ★★★☆ Sei fazer com ajuda (aplicar) → ★★★★ Sei fazer com autonomia (aplicar)
+> **Escala (Taxonomia de Bloom adaptada):** ★☆☆☆☆ Ouvi falar (lembrar) → ★★☆☆☆ Entendi (compreender) → ★★★☆☆ Sei fazer com ajuda (aplicar) → ★★★★☆ Sei fazer com autonomia (aplicar) → ★★★★★ Referência (defino o padrão e oriento os outros)
 
 
 <table align="center">
@@ -168,43 +178,43 @@ Durante o desenvolvimento do PACER, atuei como **Desenvolvedor e Scrum Master**,
     <td>Java</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Implementação das regras de negócio, validações e estrutura da aplicação.</td>
+    <td>Implementei regras de negócio e validações, como o bloqueio de critérios após a primeira sprint.</td>
   </tr>
   <tr>
     <td>JavaFX</td>
     <td>★★★★☆</td>
-    <td>Sei fazer com ajuda</td>
-    <td>Desenvolvimento e ajustes das interfaces gráficas desktop.</td>
+    <td>Sei fazer com autonomia</td>
+    <td>Ajustei telas e implementei dropdowns e barras de rolagem nas listagens de critérios e sprints.</td>
   </tr>
   <tr>
     <td>MySQL</td>
-    <td>★★★★★</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Modelagem e persistência dos dados da aplicação.</td>
+    <td>Participei da modelagem e da persistência dos dados de turmas, grupos, critérios e pontuações.</td>
   </tr>
   <tr>
     <td>Scene Builder</td>
-    <td>★★★★☆</td>
+    <td>★★★☆☆</td>
     <td>Sei fazer com ajuda</td>
-    <td>Construção visual dos layouts utilizados pelo JavaFX.</td>
+    <td>Usei o editor visual para ajustar os layouts FXML das telas.</td>
   </tr>
   <tr>
     <td>Modelagem MER</td>
     <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Definição das entidades e relacionamentos do banco de dados.</td>
+    <td>Defini entidades e relacionamentos nos diagramas MER documentados no repositório.</td>
   </tr>
   <tr>
-    <td>Git/GitHub</td>
-    <td>★★★★★</td>
+    <td>Git / GitHub</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Versionamento, branches e colaboração no projeto.</td>
+    <td>Trabalhei com branches por sprint e integrei as minhas regras às telas dos colegas.</td>
   </tr>
   <tr>
     <td>Scrum / Metodologia Ágil</td>
-    <td>★★★★★</td>
+    <td>★★★★☆</td>
     <td>Sei fazer com autonomia</td>
-    <td>Organização do backlog e facilitação das cerimônias da equipe - Daily, planning, review</td>
+    <td>Participei das quatro sprints como desenvolvedor e, durante um período, conduzi as dailys. O backlog de cada sprint está documentado no repositório.</td>
   </tr>
 </table>
 
@@ -212,38 +222,44 @@ Durante o desenvolvimento do PACER, atuei como **Desenvolvedor e Scrum Master**,
 ### 🤝 Soft Skills
 
 
+
+> **Níveis das soft skills:** Básico (pratico quando a situação pede) → Intermediário (pratico com consistência e com evidência no projeto) → Avançado (conduzo outras pessoas nessa competência)
+
 <table align="center">
   <tr>
-    <th width="200px">Habilidade</th>
+    <th width="180px">Habilidade</th>
+    <th width="120px">Nível</th>
     <th width="350px">Aplicação no Projeto</th>
   </tr>
   <tr>
     <td>Visão Sistêmica</td>
-    <td>Atuei no backend, frontend e banco de dados, compreendendo a relação entre as diferentes partes da aplicação.</td>
+    <td>Intermediário</td>
+    <td>Atuei no backend, nas telas e no banco, e entendi como uma mudança de regra afetava as três camadas.</td>
   </tr>
   <tr>
     <td>Atenção aos Detalhes</td>
+    <td>Intermediário</td>
     <td>Implementei validações e regras de negócio para evitar pontuações inválidas e comportamentos inesperados.</td>
   </tr>
   <tr>
     <td>Trabalho em Equipe</td>
-    <td>Colaborei com os demais desenvolvedores na integração das funcionalidades e estruturas do sistema.</td>
+    <td>Intermediário</td>
+    <td>Integrei as minhas regras de negócio às telas feitas por outros dois integrantes e ajustei as classes de modelo quando o banco mudou, sem retrabalho nas telas.</td>
   </tr>
   <tr>
     <td>Proatividade</td>
-    <td>Assumi a responsabilidade pela geração do executável e preparação da aplicação para distribuição.</td>
+    <td>Intermediário</td>
+    <td>Assumi a geração do executável .jar e a conferência das dependências para a entrega final.</td>
   </tr>
   <tr>
     <td>Organização</td>
-    <td>Acompanhei as atividades e entregas planejadas para as sprints.</td>
-  </tr>
-  <tr>
-    <td>Liderança e Facilitação</td>
-    <td>Atuei como Scrum Master, auxiliando na organização das atividades e na comunicação da equipe.</td>
+    <td>Intermediário</td>
+    <td>Planejei as minhas tarefas de acordo com o backlog de cada uma das quatro sprints.</td>
   </tr>
   <tr>
     <td>Gestão do Tempo</td>
-    <td>Contribuí para o acompanhamento das prioridades e dos prazos definidos para as entregas.</td>
+    <td>Intermediário</td>
+    <td>Entreguei as regras de negócio dentro do prazo de cada sprint.</td>
   </tr>
 </table>
 
@@ -253,6 +269,6 @@ Durante o desenvolvimento do PACER, atuei como **Desenvolvedor e Scrum Master**,
   <tr>
     <td width="33%" align="left"><a href="API-1-semestre.md">← Projeto anterior: 1º Semestre</a></td>
     <td width="34%" align="center"><a href="../README.md">Todos os projetos</a></td>
-    <td width="33%" align="right"><a href="API-3-Semestre.md">Próximo projeto: 3º Semestre →</a></td>
+    <td width="33%" align="right"><a href="API-3-semestre.md">Próximo projeto: 3º Semestre →</a></td>
   </tr>
 </table>
